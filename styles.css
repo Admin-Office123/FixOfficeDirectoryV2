@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  color: #1a1a1a;
+}
+
+h1 {
+  text-align: center;
+  font-size: 42px;
+  margin-top: 20px;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+#clock {
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  font-size: 34px;
+  font-weight: 600;
+}
+
+#weather {
+  position: absolute;
+  top: 25px;
+  right: 40px;
+  font-size: 22px;
+}
+
+#directory {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.suite {
+  width: 320px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.suite h2 {
+  font-size: 24px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.entry {
+  font-size: 18px;
+  margin: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+}
+
+/* remove last line */
+.entry:last-child {
+  border-bottom: none;
+}
+
+.small-text {
+  font-size: 16px;
+}
